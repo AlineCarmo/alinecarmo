@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center">Olá! Me chamo Aline Carmo 👽</h1>
 
-<!--
-**AlineCarmo/alinecarmo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  
+<p align="center">
+  <img width="500" height="500" alt="Image" src="https://github.com/user-attachments/assets/fc95063f-d94e-4ba3-81e7-4ab305da1136" />
+  <p>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 align="center">Bem vindo ao meu perfil ✨ </h2>
+
+
+🖥️ Sou `Estudante de Análise e Desenvolvimento de Sistemas` e estou em transição da área administrativa para tecnologia, com foco em `Desenvolvimento Front-End`.
+
+🎨 Possuo formação concluída em `Computação Gráfica`, na qual desenvolvi conhecimentos em animação/pintura digital, efeitos visuais, edição de vídeos e aprimoramento de imagens digitais.
+
+🎮 Apaixonada por `Games, Tecnologia e Design` ♡
+
+
+
+<h2 align="center">💻 Em aprendizado: </h2>
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-8C3B45?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-8C3B45?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-8C3B45?style=for-the-badge&logo=javascript&logoColor=white">
+</p>
+
+
+<h2 align="center">👩🏻‍💻 Contato: </h2>
+
+
+<p align="center">
+<a href="https://www.linkedin.com/in/alinecarmosv/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+<a href="https://instagram.com/lyahs_" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+<a href="https://www.twitch.tv/lyahs_/about" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
+<a href = "mailto:alinecarmo.sv@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+</p>
+  
